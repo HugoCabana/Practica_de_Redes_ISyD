@@ -1,0 +1,1 @@
+Objetivo: Crear una API usando FastAPI que permita manejar archivos: listar, crear y ver el contenido de los archivos indicados. Se recomienda revisar la guía oficial para antes de comenzar  https://fastapi.tiangolo.com/tutorial/

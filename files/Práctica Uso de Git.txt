@@ -1,0 +1,1 @@
+Introducción Git es un sistema de control de versiones distribuido que permite a múltiples desarrolladores trabajar en el mismo proyecto de manera colaborativa sin sobrescribir el trabajo de los demás.
